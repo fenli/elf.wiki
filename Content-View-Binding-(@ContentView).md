@@ -1,4 +1,4 @@
-@ContentView can be used to automatically set content view of Activities, Fragments and Dialogs. Just put this annotation on top of your Activity/Fragment/Dialog class and framework will do the job for you (inflating/applying the layout).
+`@ContentView` can be used to automatically set content view of Activities, Fragments and Dialogs. Just put this annotation on top of your Activity/Fragment/Dialog class and framework will do the job for you (inflating/applying the layout).
 
 See this example below.
  
