@@ -58,7 +58,7 @@ public void spinner1ItemSelected(int position) {
 
 ##### @OnCheckedChanged: Commonly used in CompoundButton (CheckBox, RadioButton, Toggle, etc)
 ```java
-@OnCheckedChanged(R.id.spinner1)
+@OnCheckedChanged(R.id.checkbox1)
 public void checkBox1CheckedChanged(boolean checked) {
     // Method that tagged using @OnCheckedChanged needs to have 1 boolean parameter.
 }
