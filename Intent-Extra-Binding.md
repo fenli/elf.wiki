@@ -1,4 +1,4 @@
-`@IntentExtra` can be used to bind Activity's Extra. It has same functionality as `getIntent().getExtra("key")`. 
+`@IntentExtra` can be used to bind Activity's Extra. It has same functionality as `getIntent().get...Extra("key");` 
 
 
 ##### First Activity
@@ -50,4 +50,4 @@ public class SecondActivity extends BaseActivity {
 }
 ```
 
-For fragment parameters, take a look into [this]().
+For fragment arguments/parameters, take a look into [this](https://github.com/fenli/elf/wiki/Fragment's-Arguments-Binding).
