@@ -12,9 +12,9 @@ public class MainActivity extends BaseActivity {
     @OnClick(R.id.button1)
     public void onButton1Clicked() {
         Intent i = new Intent(this, SecondActivity.class);
-        i.putIntExtra("id", 1);
-        i.putStringExtra("full_name", "John Doe");
-        i.putSerializeableExtra("profile", new Profile());
+        i.putExtra("id", 1);
+        i.putExtra("full_name", "John Doe");
+        i.putExtra("profile", new Profile());
         startActivity(i);
     }
 }
