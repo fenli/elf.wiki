@@ -1,5 +1,6 @@
 `@IntentExtra` can be used to bind Activity's Extra. It has same functionality as `getIntent().getExtra("key")`. 
 
+
 ##### First Activity
 ```java
 @ContentView(R.layout.activity_main)
@@ -14,7 +15,7 @@ public class MainActivity extends BaseActivity {
         Intent i = new Intent(this, SecondActivity.class);
         i.putExtra("id", 1);
         i.putExtra("full_name", "John Doe");
-        i.putExtra("profile", new Profile());
+        i.putExtra("user_profile", new Profile());
         startActivity(i);
     }
 }
@@ -39,7 +40,6 @@ public class SecondActivity extends BaseActivity {
     @IntentExtra("full_name")
     private String fullName;
 
-    // This tag can even bind any kind of object that implements Serializeable
     @IntentExtra("user_profile")
     private Profile userProfile;
 
