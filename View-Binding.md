@@ -13,7 +13,7 @@ public class MainActivity extends BaseActivity {
 
     @Override
     protected void onContentViewCreated() {
-        // Access view without initialization by findViewById()
+        // Access view without initialization using findViewById()
         title.setText("Send message:");
     }
 }
