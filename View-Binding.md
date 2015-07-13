@@ -1,6 +1,6 @@
-`@ViewId` can be used to bind any kind of view into variable. It has same functionality as findViewbyId().
+`@ViewId` can be used to bind any kind of view into variable. It has same functionality as findViewById().
 
-### Examble
+### Example
 ```java
 @ContentView(R.layout.activity_main)
 public class MainActivity extends BaseActivity {
