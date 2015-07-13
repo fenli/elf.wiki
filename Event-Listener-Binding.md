@@ -1,4 +1,4 @@
-You can tag any method in your class as an even listener using annotation. Some of the annotations require the method to have mandatory parameters. This is the list of supported event.
+You can tag any method in your class as an event listener using annotation. Some of the annotations require the method to have mandatory parameters. This is the list of supported event.
 
 ##### @OnClick : Used in any kind of View
 ```java
