@@ -15,6 +15,7 @@ public class MainActivity extends BaseActivity {
         Fragment fragment = new ProfileFragment();
         Bundle params = new Bundle();
         params.putString("full_name", "John Doe");
+        fragment.setArguments(params);
         replaceFragment(R.id.fragment_container, fragment);
     }
 }
