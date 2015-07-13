@@ -60,6 +60,6 @@ public void spinner1ItemSelected(int position) {
 ```java
 @OnCheckedChanged(R.id.spinner1)
 public void checkBox1CheckedChanged(boolean checked) {
-    // Method that tagged using @OnCheckedChangedneeds to have 1 boolean parameter.
+    // Method that tagged using @OnCheckedChanged needs to have 1 boolean parameter.
 }
 ```
