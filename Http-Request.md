@@ -56,20 +56,20 @@ HttpRequest request = new HttpRequest.Builder("http://www.example.com/api/upload
 
 ##### Get Response As String
 ```java
-request.getTextContent();
+String response = request.getTextContent();
 ```
 
 ##### Get Response As Bitmap
 ```java
-request.getBitmapContent();
+Bitmap bm = request.getBitmapContent();
 ```
 
 ##### Get Response As InputStream
 ```java
-request.getInputStream();
+InputStream is = request.getInputStream();
 ```
 
 ##### Get Response Status Code (eg: 200 OK, 404 Not Found, etc)
 ```java
-request.getHttpURLConnection().getResponseCode();
+int code = request.getHttpURLConnection().getResponseCode();
 ```
